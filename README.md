@@ -1,8 +1,8 @@
 # Afterglow Subtitles
 
-A subtitle font based on Quicksand Bold. It adds characters that subtitles often use and Quicksand lacks, such as music notes, stars, hearts, arrows, and Greek and Cyrillic letters. Characters it still doesn't have show as a space instead of a box.
+A subtitle font based on Quicksand Bold. It adds characters that subtitles often use and Quicksand lacks, such as music notes, stars, hearts, arrows, and Greek and Cyrillic letters. Characters it still doesn't have show as a space instead of a box. It is sized to match common subtitle fonts such as Roboto, where Quicksand itself comes out smaller.
 
-**Download:** https://cdn.jsdelivr.net/gh/KC-Core/afterglow-subtitles/afterglow.ttf
+**Download:** https://cdn.jsdelivr.net/gh/KC-Core/afterglow-subtitles/afterglow2.ttf
 
 In the AIOStreams app, add it under **Settings > Subtitles > Text > Font file**.
 
