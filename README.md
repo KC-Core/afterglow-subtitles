@@ -1,11 +1,16 @@
 # Afterglow Subtitles
 
-A subtitle font based on Quicksand Bold. It adds characters that subtitles often use and Quicksand lacks, such as music notes, stars, hearts, arrows, and Greek and Cyrillic letters. Characters it still doesn't have show as a space instead of a box. It is sized to match common subtitle fonts such as Roboto, where Quicksand itself comes out smaller.
+Two bold subtitle fonts for the AIOStreams app. Pick one:
 
-**Download:** https://cdn.jsdelivr.net/gh/KC-Core/afterglow-subtitles@main/afterglow2.ttf
+| Font | Made from | Download |
+| --- | --- | --- |
+| **Nightfall Subtitles** | Manrope Bold | https://cdn.jsdelivr.net/gh/KC-Core/afterglow-subtitles@main/nightfall.ttf |
+| **Afterglow Subtitles 2** | Quicksand Bold | https://cdn.jsdelivr.net/gh/KC-Core/afterglow-subtitles@main/afterglow2.ttf |
 
-In the AIOStreams app, add it under **Settings > Subtitles > Text > Font file**.
+Both add characters that subtitles often use, such as music notes, stars, hearts and arrows. Characters they still don't have show as a space instead of a box. Both are sized to match common subtitle fonts such as Roboto, where Manrope and Quicksand themselves come out smaller.
+
+In the AIOStreams app, add one under **Settings > Subtitles > Text > Font file**.
 
 ## License
 
-[SIL Open Font License 1.1](LICENSE.txt). Made from Quicksand, Comfortaa, Noto Sans, Noto Sans Math, Noto Sans Symbols and Noto Sans Symbols 2, and renamed as the license asks. It isn't made or endorsed by their authors.
+[SIL Open Font License 1.1](LICENSE.txt). Made from Manrope, Quicksand, Comfortaa, Noto Sans, Noto Sans Math, Noto Sans Symbols and Noto Sans Symbols 2, and renamed as the license asks. They aren't made or endorsed by those fonts' authors.

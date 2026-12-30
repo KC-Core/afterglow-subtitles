@@ -1,4 +1,6 @@
 Afterglow Subtitles is Quicksand Bold with extra characters added, renamed as the license asks.
+Nightfall Subtitles is Manrope Bold with extra characters added.
+Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope).
 Copyright 2011 The Quicksand Project Authors (https://github.com/andrew-paglinawan/QuicksandFamily), with Reserved Font Name "Quicksand".
 Copyright 2011 The Comfortaa Project Authors (https://github.com/alexeiva/comfortaa), with Reserved Font Name "Comfortaa".
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts). Copyright 2022 Google LLC (Noto Sans Math).
